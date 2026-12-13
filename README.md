@@ -2,7 +2,7 @@
 
 Минималистичный список задач с объёмным фоном на Three.js, стеклянной карточкой и плавными микроанимациями. Все задачи хранятся в `localStorage` — перезагрузка страницы ничего не стирает.
 
-**Демо:** https://orbit-todo.vercel.app — ссылка появится после деплоя (см. раздел «Деплой»).
+**Демо:** https://orbit-todo-ochre.vercel.app
 **Код:** https://github.com/zzzimbur/orbit-todo
 
 ![Orbit — десктоп](docs/screenshot-desktop.png)
